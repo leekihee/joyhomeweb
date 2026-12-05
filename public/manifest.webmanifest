@@ -1,0 +1,19 @@
+{
+  "name": "JOYHOME English Center",
+  "short_name": "JOYHOME",
+  "description": "JOYHOME English Center — small classes, big attention. Trung tâm Anh ngữ tại Việt Nam.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#ec4899",
+  "background_color": "#fdf2f8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    }
+  ]
+}

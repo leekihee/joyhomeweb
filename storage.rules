@@ -1,0 +1,77 @@
+rules_version = '2';
+
+// =============================================================================
+// JOYHOME Academy — Cloud Storage Security Rules
+//
+// 저장 경로: artifacts/{appId}/public/media/{folder}/{fileName}
+//   → src/lib/storage.js:16 ROOT 상수와 반드시 일치해야 함
+//   실제 사용 folder: 'homework'(ManageHomework), 'notices'(ManageNotices),
+//                     'gallery'(ManageGallery)
+//
+// ⚠️ 배포 전 필수: adminUids() 를 firestore.rules 와 동일하게 채울 것.
+//
+// 배포: firebase deploy --only storage
+// =============================================================================
+
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    // ── 관리자 판정 (firestore.rules 와 동일하게 유지) ────────────────────────
+    function adminUids() {
+      return [
+        'kjgSl8L00LVtMxpkvrv6WFCnvEs1'
+      ];
+    }
+
+    function isAdmin() {
+      return request.auth != null
+          && (request.auth.token.get('admin', false) == true
+              || request.auth.uid in adminUids());
+    }
+
+    // ── 업로드 허용 형식 ────────────────────────────────────────────────────
+    // 클라이언트의 accept 속성(src/components/FileUploadInput.jsx:41)은 우회
+    // 가능한 힌트일 뿐이므로, 실제 차단은 여기서 한다.
+    // image/svg+xml 은 스크립트를 품을 수 있어 의도적으로 제외.
+    function isImage() {
+      return request.resource.contentType.matches('image/(jpeg|png|gif|webp)');
+    }
+
+    function isDocument() {
+      return request.resource.contentType in [
+        'application/pdf',
+        'application/msword',
+        'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+        'application/vnd.ms-excel',
+        'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+        'application/vnd.ms-powerpoint',
+        'application/vnd.openxmlformats-officedocument.presentationml.presentation',
+        'application/zip',
+        'application/x-zip-compressed'
+      ];
+    }
+
+    function isAllowedUpload() {
+      return request.resource != null
+          && request.resource.contentType != null
+          && request.resource.size > 0
+          && ((isImage()    && request.resource.size <= 10 * 1024 * 1024)
+              || (isDocument() && request.resource.size <= 25 * 1024 * 1024));
+    }
+
+    // ── 공개 미디어 ─────────────────────────────────────────────────────────
+    match /artifacts/{appId}/public/media/{folder}/{fileName} {
+
+      // 갤러리·공지 이미지·숙제 파일은 공개 사이트가 그대로 링크한다.
+      allow read: if true;
+
+      // 업로드/교체는 관리자 + 형식·용량 통과분만
+      allow create, update: if isAdmin() && isAllowedUpload();
+
+      // 삭제 시에는 request.resource 가 없으므로 형식 검사를 걸지 않는다.
+      allow delete: if isAdmin();
+    }
+
+    // 그 외 모든 경로는 기본 거부.
+  }
+}

@@ -1,0 +1,129 @@
+id,name,school,grade,phone,parentName,parentPhone,status,joinDate,birthDate,pin,gender,note,classIds
+stu_6c836f1e740b,Nguy?n B?o An,,1,,Nguy?n Th? H?i,0398190685,active,,10/5/2019,1000,,,L?P 1
+stu_8f36bdf2b6be,Tr?n Tu?n Ki?t,,1,,Nguy?n Th? Hoa,0372590868,active,,27/10/2019,1001,,,L?P 1
+stu_dc7efe043623,Nguy?n P Tu? Nhi,,1,,Nguy?n T Phuong Anh,0943651989,active,,18/9/2019,1002,,,L?P 1
+stu_ded21564cabf,Ðào Xuân Ti?n,,1,,Ð? T Minh Nguy?t,0912787898,active,,24/6/2019,1003,,,L?P 1
+stu_c42e405c4ba7,Bùi Tùng Bách,,1,,Tr?n T Bích Phu?ng,0988413079,active,,17/9/2019,1004,,,L?P 1
+stu_d8db1bbaa8c1,Bùi Ð?c Trí,,1,,Phùng T Thúy H?nh,0972568198,active,,10/8/2019,1005,,,L?P 1
+stu_557837626c01,Nguy?n An Khánh,,1,,Nguy?n T H?ng Nhung,0983466202,active,,31/12/2019,1006,,,L?P 1
+stu_f38b3ece87bb,Luu Ng?c Hân,,1,,Nguy?n T Ng?c Hoa,0989519521,active,,5/5/2019,1007,,,L?P 1
+stu_99fe38462b49,Nguy?n H?i Lâm,,1,,Nguy?n Th? Thuong,0982225475,active,,22/3/2019,1008,,,L?P 1
+stu_ff035399bab1,Nguy?n Van Duong,,1,,Nguy?n Th? Trang,0988509232,active,,25/01/2019,1009,,,L?P 1
+stu_114f03371196,Ph?m Hoàng Lâm,,1,,Nguy?n Th? Hòa,0972404772,active,,13/10/2019,1010,,,L?P 1
+stu_9d5c995b9f5f,Nguy?n Minh Quang,,1,,Bùi Tuy?t Ngân,0967943643,active,,21/5/2019,1011,,,L?P 1
+stu_ecf6d561d10a,Ð? H?i Duong,,1,,Ngô T Minh Nguy?t,0976367790,active,,7/4/2019,1012,,,L?P 1
+stu_c0fe9fb59fec,Nguy?n H?ng Phúc,,1,,Ph?m Th? Th?nh,0964845589,active,,22/5/2019,1013,,,L?P 1
+stu_798ba0db8452,Nguy?n Tr?ng Khang,,1,,Lê Th? M? Trang,0976292214,active,,9/12/2019,1014,,,L?P 1
+stu_43afcadf8d7d,Ngô Phúc Khang,,1,,Nguy?n Nguy?t Ánh,0398484828,active,,2/12/2019,1015,,,L?P 1
+stu_318280b1b883,Bùi Anh Tu?n,,1,,Nguy?n Th? Sao,0395987186,active,,29/9/2019,1016,,,L?P 1
+stu_26ce9df4c1a4,Ð?ng Ð? Nh?t Minh,,1,,Ð? Th? Cúc,0988639622,active,,16/08/2019,1017,,,L?P 1
+stu_6714ab30e9e5,Nguy?n Ti?n Quang,,1,,Nguy?n Thu Phuong,0982148796,active,,14/01/2019,1018,,,L?P 1
+stu_68afa2dac718,Nguy?n Trà My,,1,,Nguy?n Th? Trang,0966045308,active,,14/9/2019,1019,,,L?P 1
+stu_fcb4836568e9,Ðang Khôi,,1,,M? Trang,0988833241,active,,2019,1020,,,L?P 1
+stu_3575841ca75b,Nguy?n H?i Ðang A,,2,,Nguy?n Minh Tu?n,0816162222,active,,13/8/2018,1021,,,L?P 2 (T?I TH? 3)
+stu_ade9ffd56441,Tr?n Ðình Phúc,,2,,Nguy?n Th? H?ng,0961254899,active,,4/7/2018,1022,,,L?P 2 (T?I TH? 3)
+stu_6753c4e70c66,Ð?ng Gia Linh,,2,,Ð? Bích Liên,0984484998,active,,4/5/2018,1023,,,L?P 2 (T?I TH? 3)
+stu_8443aed9e8ee,Ðào Gia Hung,,2,,Ðào Ðình Khiêm,0963562190,active,,30/12/2018,1024,,,L?P 2 (T?I TH? 3)
+stu_b63e2da16151,Nguy?n Gia Hân(2a1),,2,,T? Th? Huong,0979529556,active,,2018,1025,,,L?P 2 (T?I TH? 3)
+stu_9fdfae2ad9f7,T? Qu?nh Chi,,2,,T? Duy B?c,0974719729,active,,2018,1026,,,L?P 2 (T?I TH? 3)
+stu_0633576bb665,Nguy?n Thi?n Nhân,,2,,Nguy?n Van Toàn,0974281631,active,,Mar-18,1027,,,L?P 2 (T?I TH? 3)
+stu_6da1cf024f06,Nguy?n Minh Khang,,2,,Vu Th? Thu Hu?ng,0987678198,active,,Nov-18,1028,,,L?P 2 (T?I TH? 3)
+stu_c4b948e8262a,Tr?n H?ng H?nh,,2,,Nguy?n Th? H?ng,0961254899,active,,2018,1029,,,L?P 2 (T?I TH? 3)
+stu_2efeb8501bb4,Hán Gia Huy,,2,,Hán Th? Nha Trang,0975416379,active,,5/11/2018,1030,,,L?P 2 (T?I TH? 3)
+stu_6920b14c28e3,Nguy?n Th?o Nguyên,,2,,Nguy?n Anh Tuy?n,0987722258,active,,2018,1031,,,L?P 2 (T?I TH? 3)
+stu_3ab3f68a19df,Ðoàn Thanh Vy,,2,,M? Hoài,0989997020,active,,3/1/2018,1032,,,L?P 2 (T?I TH? 3)
+stu_5c06b00ac080,Nguy?n Nhu Qu?nh,,2,,H?u Tru?ng,0982757826,active,,31/12/2018,1033,,,L?P 2 (T?I TH? 3)
+stu_cdef396b3490,Nguy?n Gia Hân (2a7),,2,,Nguy?n Th? Hà N?i,0972472222,active,,Mar-18,1034,,,L?P 2 (T?I TH? 3)
+stu_96692d3177ad,Nguy?n Thành Ð?t,,2,,Thu Hu?ng,,active,,2018,1035,,,L?P 2 (T?I TH? 3)
+stu_b497bb0cfeb1,Hà My,,2,,Nguy?n Th? Bình,0977033999,active,,2018,1036,,,L?P 2 (T?I TH? 3)
+stu_9df4ba2d8224,Nguy?n Th? Khánh Ngân,,2,,M? Huy?n,,active,,2018,1037,,,L?P 2 (T?I TH? 3)
+stu_51fed8317a25,Phan Anh Phúc Nguyên,,2,,B?ch T Phuong An,0982141288,active,,2018,1038,,,L?P 2 (T?I TH? 3)
+stu_8d475e198e4d,Nguy?n Ðoàn Y?n Nhi,,2,,Ðoàn Phuong Loan,0969692097,active,,16/3/2018,1039,,,L?P 2 (T?I TH? 3)
+stu_e25f9259d18b,Nguy?n Van Th?nh,,2,,M? Huong,0376113847,active,,2018,1040,,,L?P 2 (T?I TH? 2)
+stu_5fa5af12ae79,Tr?n Thái Son,,2,,Nguy?n Th? Ti?n,0962253692,active,,18/11/2018,1041,,,L?P 2 (T?I TH? 2)
+stu_5ab1b4cd2f40,Hà L?c Cu?ng,,2,,Nguy?n Th? Minh H?i,0974719778,active,,4/7/2018,1042,,,L?P 2 (T?I TH? 2)
+stu_ea0e772f9215,Lê Nguy?n B?o An,,2,,M? Nga,0983944036,active,,20/12/2018,1043,,,L?P 2 (T?I TH? 2)
+stu_d2a31d938f6b,Nguy?n Th? Kim Ngân,,2,,Bà Hòa,0966171486,active,,30/12/2018,1044,,,L?P 2 (T?I TH? 2)
+stu_432746c1a32a,Ð? Ng?c Qu? Chi,,2,,Nguy?n Th? Thu H?nh,,active,,17/6/2018,1045,,,L?P 2 (T?I TH? 2)
+stu_5d95adc93b94,T? Di?u Anh,,2,,Nguy?n Th? Lan,0975111257,active,,14/7/2018,1046,,,L?P 2 (T?I TH? 2)
+stu_6ff3f600e37a,Nguy?n Ðang Phong,,2,,Ð? Th? Tuy?t Mai,0972638095,active,,11/4/2018,1047,,,L?P 2 (T?I TH? 2)
+stu_f2e86ca5c930,Nguy?n B?o Ng?c,,2,,Ð? Th? Nhiên,0868678882,active,,11/2/2018,1048,,,L?P 2 (T?I TH? 2)
+stu_6da984670410,Nguy?n H?i Vân,,2,,Nguy?n Th? Thu,0983422273,active,,11/12/2018,1049,,,L?P 2 (T?I TH? 2)
+stu_00512564d968,Nguy?n Ng?c Tu?ng Vy,,2,,Nguy?n Hoài Thu,0944023689,active,,2018,1050,,,L?P 2 (T?I TH? 2)
+stu_8edf87e651b7,Ph?m Hoài An,,2,,Lê Th? Hoa,0989972350,active,,2018,1051,,,L?P 2 (T?I TH? 2)
+stu_c6d44bb98cff,Tr?n H?i Long,,2,,Lê Th? Mai,0385467289,active,,2018,1052,,,L?P 2 (T?I TH? 2)
+stu_611d198da641,Nguy?n Phuong Anh,,2,,Tr?nh Th? Kim Liên,0868678882,active,,2018,1053,,,L?P 2 (T?I TH? 2)
+stu_98df0396dd37,Cù Ng?c Minh Giang,,2,,Ðoàn Th? Bích Liên,0904643728,active,,2018,1054,,,L?P 2 (T?I TH? 2)
+stu_fc965fdbb5c1,Di?p Anh,,2,,M? Phuong,0904100444,active,,2018,1055,,,L?P 2 (T?I TH? 2)
+stu_a57e435b5fea,B?o Anh,,2,,Bác Hi?n,0388686261,active,,11/11/2016,1056,,,L?P 2 (T?I TH? 2)
+stu_b3b57ae14877,Bùi Th?o Ngân,,2,,Ph?m Th? Tâm,0975416379,active,,2018,1057,,,L?P 2 (T?I TH? 2)
+stu_8ef3b03a4b32,Tr?n Nhu Bích Ngân,,3,,Ðoàn Th? Giang,0979006190,active,,4/7/2017,1058,,,L?P 3
+stu_c3b513bac01a,Vu Ðang Kiên,,3,,Nguy?n Th? H?p,0982525889,active,,2/1/2017,1059,,,L?P 3
+stu_01d07847e67c,Nguy?n Công Quang Minh,,3,,Nguy?n Công Hung,0982458782,active,,2017,1060,,,L?P 3
+stu_9f002542c5c4,Phan Lê Minh Quân,,3,,Lê Mai Huong,0343063287,active,,29/10/2017,1061,,,L?P 3
+stu_810772500776,T? Ng?c Di?p,,3,,Nguy?n Th? Tâm,0944869456,active,,2/9/2017,1062,,,L?P 3
+stu_d0cec0426f02,Truong Qu?nh Anh,,3,,Nguy?n Th? Chín,0982233187,active,,2017,1063,,,L?P 3
+stu_5ca5a5343a6f,Lê Ð?c Duy,,3,,Nguy?n Th? Xuyên,0977230584,active,,2017,1064,,,L?P 3
+stu_03d10d4c07cd,Lê Cát Vy Anh,,3,,Lê Phúc Lê Trang,0988965681,active,,2017,1065,,,L?P 3
+stu_f587455d00ad,Nguy?n Y?n Nhi,,3,,Nguy?n Th? Sen,0969287310,active,,2017,1066,,,L?P 3
+stu_d793efc2375b,Tr?n Quang Kh?i,,3,,Nguy?n T Thu Trang,0338789277,active,,30/7/2017,1067,,,L?P 3
+stu_25181497b830,Nguy?n Gia Hung,,3,,Ð? Th? Lý,0925851995,active,,11/12/2017,1068,,,L?P 3
+stu_fb960fe5d92f,Hoàng Thanh Huy?n,,3,,Nguy?n Th? Thu,0372212325,active,,19/8/2017,1069,,,L?P 3
+stu_57f42daf6136,Thi?u Chí Tu?n,,3,,Luong Thúy Nga,0978557580,active,,3/4/2017,1070,,,L?P 3
+stu_b41392021960,Nguy?n Nh?t Anh,,3,,Nguy?n T Thanh Loan,0973795620,active,,17/3/2016,1071,,,L?P 3
+stu_8ae958b28da1,Luu Hoàng Anh,,3,,Ð? Th? Thúy H?ng,0968949994,active,,8/1/2017,1072,,,L?P 3
+stu_df5a3b111063,Nguy?n Khánh Linh,,3,,Nguy?n Th? Th?m,0364646225,active,,1/4/2017,1073,,,L?P 3
+stu_23f58d4df323,Nguy?n Anh Tú,,3,,Tr?nh Kim Liên,0989970839,active,,17/3/2017,1074,,,L?P 3
+stu_6e06eefd083b,Nguy?n Minh Khang,,3,,Nguy?n T Thu Huy?n,0985799833,active,,27/7/2017,1075,,,L?P 3
+stu_038106af1b00,Nguy?n Ti?n Gia Huy,,3,,Lê Th? Cúc,0979882546,active,,14/11/2017,1076,,,L?P 3
+stu_92dc93966cb8,Nh?t Anh,,3,,,,active,,,1077,,,L?P 3
+stu_7597fac9d893,Nguy?n Hoàng H?i Ðang,,3,,Hoàng Th? Thu Hà,0968976669,active,,22/12/2017,1078,,,L?P 3
+stu_347cff488404,Nguy?n Quang Ðang,,3,,Nguy?n Quang Hung,0963520684,active,,21/8/2017,1079,,,L?P 3
+stu_e10415692424,Hoàng Huy?n My,,4,,Phan Th? Huy?n,0963561989,active,,28/10/2016,1080,,,L?P 4
+stu_8c824aa61e07,Nguy?n H?i Phong,,4,,Nguy?n Hoài Thu,0944023689,active,,16/2/2016,1081,,,L?P 4
+stu_1565b189e75d,Nguy?n Tùng Lâm,,4,,Nguy?n Thanh Tùng,0965962929,active,,20/9/2016,1082,,,L?P 4
+stu_e5b5ad7d27dc,Nguy?n Minh Ðang,,4,,Nguy?n Minh Phúc,0976943643,active,,24/9/2016,1083,,,L?P 4
+stu_bcef7550ddc7,Nguy?n Duong Ng?c Minh,,4,,Duong Th? Quyên,0987922301,active,,25/01/2016,1084,,,L?P 4
+stu_74be2c3a4c00,Tr?n Luu Khánh Vy,,4,,Luu Th? Khánh,0987579717,active,,18/8/2016,1085,,,L?P 4
+stu_d3339b14035a,Nhu Lê Ð?c Anh,,4,,Lê Th? Thu Nga,0962310528,active,,7/4/2016,1086,,,L?P 4
+stu_45b36112b48d,Lê Qu?nh Anh,,4,,Lê Th? Tâm,0973136085,active,,7/12/2016,1087,,,L?P 4
+stu_55b9dbc5bac1,Lê Quang Tùng,,4,,Nguy?n Th? Thúy,0984490084,active,,27/4/2016,1088,,,L?P 4
+stu_2891de63012e,Nguy?n Thanh Thu,,4,,Tr?n T Thanh Loan,0975638931,active,,30/01/2016,1089,,,L?P 4
+stu_43d023c98191,Ng?c Anh,,4,,Nguy?n Th? Hà,0985333223,active,,2016,1090,,,L?P 4
+stu_6e804ebcb496,Lê Minh Thành,,4,,Lê Van Trung,0984070466,active,,3/4/2016,1091,,,L?P 4
+stu_1d20cde86a18,Nguy?n Phi Cu?ng,,4,,Nguy?n Phi Tùng,0965618868,active,,31/3/2016,1092,,,L?P 4
+stu_96be49bdef4e,Ð?ng B?o Ng?c,,4,,Hoàng Th? Thanh Th?y,0377703127,active,,30/4/2016,1093,,,L?P 4
+stu_9d61b51cd8c1,Vu Nam H?i,,4,,Nguy?n Th? H?nh,0973494365,active,,21/02/2016,1094,,,L?P 4
+stu_f1c790fb3ef2,Qu?ng Minh Chí,,4,,Lê H?ng Nhung,,active,,23/5/2016,1095,,,L?P 4
+stu_2762d140875a,Ph?m Th?o Nguyên,,4,,T? Th? T?nh,0977045689,active,,3/12/2016,1096,,,L?P 4
+stu_34b71b3c1b19,L?i Ðình Phong,,4,,L?i Ðình Tr?ng,0986446914,active,,4/3/2016,1097,,,L?P 4
+stu_b012b37a1917,Nguy?n Trí H?i,,4,,Nguy?n Th? Minh,0383948185,active,,13/02/2016,1098,,,L?P 4
+stu_17a195529a09,Tr?n Minh Khang,,4,,Tr?n Van Khánh,0985223078,active,,30/01/2016,1099,,,L?P 4
+stu_da1f76ca6eeb,Vu Tu?n Anh,,4,,Ð? Th? Luong,0986042198,active,,12/7/2016,1100,,,L?P 4
+stu_9bf0f7c2befe,Nguy?n Khánh Huy?n,,4,,Vu Th? Thu Hu?ng,0987678198,active,,5/8/2016,1101,,,L?P 4
+stu_cf7c7eedcc88,Ng?c Anh(Bông),,4,,Luong Th? Hoa,,active,,,1102,,,L?P 4
+stu_96ba4ba45704,Nguy?n Ph?m B?o Lâm,,4,,Hoàng T Kim Liên,0978820852,active,,17/11/2016,1103,,,L?P 4
+stu_6b4f76c2d162,Lê Thu Hà,,5,,Nguy?n Th? Nhàn,,active,,15/01/2015,1104,,,L?P 5
+stu_cf8799086d4d,Vuong Th?c Anh,,5,,Nguy?n Th? Phuong,0948020969,active,,9/9/2015,1105,,,L?P 5
+stu_30597ba207c0,Nguy?n Phúc Minh Khang,,5,,Nguy?n Quang Long,0977995601,active,,15/09/2015,1106,,,L?P 5
+stu_8848d3c10639,Nguy?n Tu? Nhi,,5,,Lê Th? Hi?n Ninh,0948205985,active,,6/12/2015,1107,,,L?P 5
+stu_17f950a277cb,Chu Hi?n Mai,,5,,Lê Th? Vân Anh,0966549044,active,,9/9/2015,1108,,,L?P 5
+stu_81f8e21571e2,Nguy?n Th? Dung,,5,,Nguy?n Th? Chiêm,0973606828,active,,20/5/2015,1109,,,L?P 5
+stu_83d403483e01,Nguy?n Ng?c Minh Phuong,,5,,Tr?nh Th? Thanh Toàn,0972059085,active,,23/6/2015,1110,,,L?P 5
+stu_8d09e625cc5c,Thi?u Minh Anh,,5,,Luong Thúy Nga,0978557580,active,,29/01/2015,1111,,,L?P 5
+stu_4f46c42dbd47,Tr?n Khôi Nguyên,,5,,Ðoàn Th? Giang,0979006190,active,,17/9/2015,1112,,,L?P 5
+stu_dbaf0cf41db1,Nguy?n B?o Châu,,5,,Ð? Th? H?ng Ngân,0368801048,active,,25/6/2015,1113,,,L?P 5
+stu_818b141dc806,Luong Tùng Anh,,5,,Nguy?n Ðoan Trang,0974974666,active,,27/6/2015,1114,,,L?P 5
+stu_b58dac1fa7af,Tr?n B?o Ng?c 5A8,,5,,Nguy?n Th? Huong Lan,0917820222,active,,17/12/2015,1115,,,L?P 5
+stu_9976bb2a1014,Nguy?n Ng?c Quyên,,5,,Nguy?n Xuân Tru?ng,09846446985,active,,28/7/2015,1116,,,L?P 5
+stu_f76cba6115f0,Luu Tu?n Anh,,5,,Nguy?n Thúy H?ng,0968949994,active,,15/01/2015,1117,,,L?P 5
+stu_c88cbb380236,Nguy?n Gia khiêm,,5,,Nguy?n Van Hi?u,0989578774,active,,10/2/2015,1118,,,L?P 5
+stu_a6f27c47c0a9,B?o Ng?c 5A3,,5,,Nguy?n Th? Hon,0868280699,active,,2/1/2015,1119,,,L?P 5
+stu_a72678c63378,Nguy?n Minh Ð?c,,5,,Nguy?n Th? Thu,0988646542,active,,11/6/2015,1120,,,L?P 5
+stu_5014cd4d8f46,Nguy?n Ti?n Ð?t,,5,,Luong Th? Kim Dung,0912895772,active,,6/5/2015,1121,,,L?P 5
+stu_b51284a34e14,Nguy?n Linh Nhi,,5,,Luong Th? Thùy Trang,0915126562,active,,3/4/2015,1122,,,L?P 5
+stu_d08e4916095b,Nguy?n Tâm Nhu,,5,,Nguy?n Th? Hoa,0985214217,active,,12/9/2015,1123,,,L?P 5
+stu_d7195b65402b,Nguy?n Phuong Trinh,,5,,Nguy?n Th? Y?n,0945518828,active,,19/6/2015,1124,,,L?P 5
+stu_dfc6633e41f0,Nguy?n Thùy Trang,,5,,Nguy?n Th? Thu,0976536386,active,,2/12/2025,1125,,,L?P 5
+stu_d21e5e01f1b3,Lê Phuong Th?o,,5,,Nguy?n Th? Liên,0984092031,active,,10/10/2025,1126,,,L?P 5
+stu_3419e9abf552,Nguy?n Ng?c Hà,,5,,Nguy?n Th? Sen,0961190407,active,,20/6/2015,1127,,,L?P 5
