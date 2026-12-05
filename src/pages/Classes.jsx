@@ -3,14 +3,16 @@ import { BookOpen, Trash2, Edit, User, Calendar, Clock, DollarSign, Users, Alert
 import { formatSchedule } from '../utils/formatters';
 import ClassStudentListModal from '../components/modals/ClassStudentListModal';
 import TuitionModal from '../components/modals/TuitionModal';
+import NewTermModal from '../components/modals/NewTermModal';
 
-const Classes = ({ classes, teachers, students, attendance, t, onAdd, onUpdate, onDelete, onUpdateStudent }) => {
+const Classes = ({ classes, teachers, students, attendance, t, lang, onAdd, onUpdate, onDelete, onUpdateStudent }) => {
     const [activeTab, setActiveTab] = useState('active'); // 'active' | 'ended'
     const [viewMode, setViewMode] = useState('list'); // 'list' | 'timetable'
     const [showModal, setShowModal] = useState(false);
     const [editingClass, setEditingClass] = useState(null);
     const [viewingClass, setViewingClass] = useState(null);
     const [tuitionClass, setTuitionClass] = useState(null);
+    const [showNewTerm, setShowNewTerm] = useState(false);
 
     const [formData, setFormData] = useState({
         name: '',
@@ -587,6 +589,9 @@ const Classes = ({ classes, teachers, students, attendance, t, onAdd, onUpdate, 
                     <button onClick={handleExportCSV} className="p-2 text-slate-400 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors bg-white shadow-sm border border-slate-200" title={t.btnExport}>
                         <FileDown size={20} />
                     </button>
+                    <button onClick={() => setShowNewTerm(true)} className="bg-white hover:bg-purple-50 text-purple-700 border border-purple-200 px-4 py-2.5 rounded-xl text-sm font-bold shadow-sm flex items-center gap-2 transition-all">
+                        <Layers size={18} /> {t.btnNewTerm || 'New term'}
+                    </button>
                     <button onClick={handleAddClick} className="bg-slate-800 hover:bg-slate-900 text-white px-4 py-2.5 rounded-xl text-sm font-bold shadow-lg shadow-slate-300 flex items-center gap-2 transition-all">
                         <Plus size={18} /> {t.newClassBtn}
                     </button>
@@ -704,6 +709,14 @@ const Classes = ({ classes, teachers, students, attendance, t, onAdd, onUpdate, 
                     </div>
                 )
             }
+
+            {showNewTerm && (
+                <NewTermModal
+                    classes={classes} students={students} teachers={teachers} lang={lang}
+                    onAdd={onAdd} onUpdateClass={onUpdate} onUpdateStudent={onUpdateStudent}
+                    onClose={() => setShowNewTerm(false)}
+                />
+            )}
 
             {/* Create/Edit Modal */}
             {

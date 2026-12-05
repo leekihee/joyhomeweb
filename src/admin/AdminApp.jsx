@@ -412,7 +412,7 @@ export default function AdminApp() {
       />;
 
       case 'classes': return <Classes
-        classes={classes} teachers={teachers} students={students} attendance={attendance} t={t}
+        classes={classes} teachers={teachers} students={students} attendance={attendance} t={t} lang={lang}
         onAdd={(d) => handleAdd('classes', d)}
         onUpdate={(d) => handleUpdate('classes', d)}
         onDelete={(id) => handleDelete('classes', id)}
