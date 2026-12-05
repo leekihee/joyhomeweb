@@ -646,7 +646,7 @@ const Documents = ({
     const hasCover = ['tkb', 'sdb', 'sdd'].includes(tab);
 
     return (
-        <div className="space-y-6">
+        <div className="space-y-6 hs-ui">
             <div>
                 <h2 className="text-2xl font-bold text-slate-800">{L.title}</h2>
                 <p className="text-sm text-slate-500 mt-1">{L.subtitle}</p>

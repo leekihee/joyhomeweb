@@ -48,3 +48,8 @@
   .print-root .hs-page.hs-landscape { page: hslandscape; }
   .print-root .hs-cancelled td { color: #000; }
 }
+
+/* 운영서류 화면의 입력칸 (다른 화면은 각 모달이 자체 <style> 로 정의) */
+.hs-ui .label-text { display: block; font-size: 0.75rem; font-weight: 700; color: #64748b; margin-bottom: 0.5rem; }
+.hs-ui .input-field { width: 100%; padding: 0.6rem 0.9rem; border-radius: 0.75rem; border: 1px solid #cbd5e1; outline: none; font-size: 0.875rem; color: #334155; font-weight: 500; background-color: #fff; }
+.hs-ui .input-field:focus { border-color: #c084fc; box-shadow: 0 0 0 3px #f3e8ff; }
