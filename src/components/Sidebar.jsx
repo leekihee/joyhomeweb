@@ -14,6 +14,7 @@ import {
     Inbox,
     Sun,
     Sparkles,
+    FolderOpen,
     X,
     LogOut
 } from 'lucide-react';
@@ -28,6 +29,7 @@ const Sidebar = ({ activeTab, setActiveTab, isOpen, setIsOpen, t, onLogout }) =>
         { id: 'summer', label: t.summerAdmin, icon: Sun },
         { id: 'attendance', label: t.attendance, icon: CalendarCheck },
         { id: 'payments', label: t.payments, icon: CreditCard },
+        { id: 'documents', label: t.docsAdmin || 'Hồ sơ chuyên môn', icon: FolderOpen },
         { id: 'counseling', label: t.counseling, icon: MessageCircle },
         { id: 'site_content', label: t.siteContent, icon: ImageIcon },
         { id: 'manage_notices', label: t.noticesAdmin, icon: Megaphone },
