@@ -36,6 +36,7 @@ import ManageHomework from '../pages/ManageHomework';
 import ManageGallery from '../pages/ManageGallery';
 import ManageMessages from '../pages/ManageMessages';
 import ExamGenerator from '../pages/ExamGenerator';
+import Documents from '../pages/Documents';
 
 // attendance / payments 를 실시간 구독할 범위(개월). 이보다 오래된 기록은
 // 관리자 화면에 올라오지 않는다. 늘리면 읽기 비용도 함께 늘어난다.
@@ -92,6 +93,8 @@ export default function AdminApp() {
   const [homework, setHomework] = useState([]);
   const [gallery, setGallery] = useState([]);
   const [messages, setMessages] = useState([]);
+  const [classLogs, setClassLogs] = useState([]);   // 수업일지(Sổ đầu bài) 강사 의견·휴강 표시
+  const [docSettings, setDocSettings] = useState(null); // 운영서류 표지·서명란 정보
   const [loadErrors, setLoadErrors] = useState({});
 
   useEffect(() => {
@@ -167,6 +170,7 @@ export default function AdminApp() {
       sub('homework', getCollection('homework'), setHomework),
       sub('gallery', getCollection('gallery'), setGallery),
       sub('contactRequests', getCollection('contactRequests'), setMessages),
+      sub('classLogs', query(getCollection('classLogs'), where('date', '>=', cutoffDate)), setClassLogs),
 
       // 계속 쌓이는 두 컬렉션만 최근 구간으로 자른다. 전체 구독은 읽기 비용이
       // 문서 수에 비례해 무한히 커진다.
@@ -177,6 +181,12 @@ export default function AdminApp() {
         doc(getCollection('siteContent'), 'main'),
         (snap) => { clearError('siteContent'); setSiteContent(snap.exists() ? snap.data() : {}); },
         noteError('siteContent')
+      ),
+
+      onSnapshot(
+        doc(getCollection('docSettings'), 'main'),
+        (snap) => { clearError('docSettings'); setDocSettings(snap.exists() ? snap.data() : null); },
+        noteError('docSettings')
       ),
 
       onSnapshot(
@@ -223,6 +233,26 @@ export default function AdminApp() {
     }
     const ref = doc(getCollection('summerConfig'), 'main');
     await setDoc(ref, data, { merge: true });
+  };
+
+  // 운영서류: 수업일지 한 칸(반+날짜) 저장. 문서 id = `${classId}_${date}` 로 고정해 중복을 막는다.
+  const handleSaveClassLog = async (id, data) => {
+    if (isDemo) {
+      setClassLogs(prev => {
+        const existing = prev.find(l => l.id === id);
+        return existing ? prev.map(l => l.id === id ? { ...l, ...data } : l) : [...prev, { ...data, id }];
+      });
+      return;
+    }
+    await setDoc(doc(getCollection('classLogs'), id), { ...data, updatedAt: Date.now() }, { merge: true });
+  };
+
+  const handleSaveDocSettings = async (data) => {
+    if (isDemo) {
+      setDocSettings(data);
+      return;
+    }
+    await setDoc(doc(getCollection('docSettings'), 'main'), data, { merge: true });
   };
 
   const handleAdd = async (coll, data) => {
@@ -454,6 +484,15 @@ export default function AdminApp() {
       />;
 
       case 'exam_generator': return <ExamGenerator />;
+
+      case 'documents': return <Documents
+        classes={classes} students={students} teachers={teachers} attendance={attendance}
+        classLogs={classLogs} docSettings={docSettings} lang={lang}
+        onUpdateClass={(d) => handleUpdate('classes', d)}
+        onUpdateStudent={(d) => handleUpdate('students', d)}
+        onSaveClassLog={handleSaveClassLog}
+        onSaveSettings={handleSaveDocSettings}
+      />;
 
       default: return <Dashboard students={students} />;
     }

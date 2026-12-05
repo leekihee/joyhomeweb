@@ -75,6 +75,7 @@ export const TRANSLATIONS = {
         // Summer (여름방학)
         summer: '여름방학',
         summerAdmin: '여름방학',
+        docsAdmin: '운영서류',
         summerDesc: '방학 기간 · 방학반 · 학생 배치를 정규 학기와 별도로 관리합니다.',
         summerPeriodTitle: '방학 기간',
         labelStartDate: '시작일',
@@ -323,6 +324,7 @@ export const TRANSLATIONS = {
         // Summer
         summer: 'Summer',
         summerAdmin: 'Summer',
+        docsAdmin: 'Records',
         summerDesc: 'Manage the vacation period, summer classes, and student placement separately from the regular term.',
         summerPeriodTitle: 'Vacation Period',
         labelStartDate: 'Start date',
@@ -554,6 +556,7 @@ export const TRANSLATIONS = {
         // Summer (Nghỉ hè)
         summer: 'Lớp hè',
         summerAdmin: 'Lớp hè',
+        docsAdmin: 'Hồ sơ chuyên môn',
         summerDesc: 'Quản lý kỳ nghỉ hè, lớp hè và xếp lớp học sinh riêng biệt với học kỳ chính.',
         summerPeriodTitle: 'Thời gian nghỉ hè',
         labelStartDate: 'Ngày bắt đầu',
